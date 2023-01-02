@@ -21,3 +21,26 @@ Specific actions could be divided into:
 ## How to collaborate
 
 Issues should be started for each specific action. 
+
+## How to get WHOS WMDR records
+
+1. Register to WHOS to get a token [here](https://whos.geodab.eu/gs-service/whos/registration.html)
+2. Use your favorite client tool to connect to the WHOS-DAB OAI-PMH endpoint: https://whos.geodab.eu/gs-service/services/essi/token/<MY_TOKEN>/view/<SELECTED_VIEW>/oaipmh
+3. Set the verb as a request parameter:
+ - verb=ListRecords to download whole datasets
+ - verb=GetRecord to download a single record. Requires identifier=<IDENTIFIER>
+ - verb=ListIdentifiers to download the list of identifiers of the dataset 
+4. Additionally, set metadataPrefix=WIGOS-1.0 to get the records in the WMDR-1.0 format
+5. Alternatively, download, install and use [pywmdr](https://github.com/wmo-im/pywmdr) with the following sintax:
+
+    `pywmdr harvest [OPTIONS] {identifiers|records|record|parse_files} OUTPUT`
+
+Instructions for download and install can be found in the repo's [README](https://github.com/wmo-im/pywmdr#readme)
+## How to evaluate metadata KPIs
+
+1. Get WMDR records as above
+2. Evaluate the retrieved files and save the results using pywmdr:
+
+   `pywmdr metrics [OPTIONS] {evaluate|metrics} PATH`
+
+For more help on pywmdr commands, run pywmdr [COMMAND] --help or read the [README](https://github.com/wmo-im/pywmdr#readme)
