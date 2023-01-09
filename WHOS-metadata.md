@@ -1,3 +1,5 @@
+NOTE: moved to [https://github.com/wmo-im/HydroWIGOS/tree/main/whos-metadata](https://github.com/wmo-im/HydroWIGOS/tree/main/whos-metadata) 
+
 ## Abstract
 
 This repository is intended to host discussions about [WHOS](https://community.wmo.int/activity-areas/wmo-hydrological-observing-system-whos) (WMO Hydrological Observing System) metadata, with focus in enhancing the metadata records as made available through any of the WHOS-DAB (Data Access Broker [DAB](https://github.com/ESSI-Lab/DAB)) profilers such as [OAI-PMH](https://www.openarchives.org/pmh/).
